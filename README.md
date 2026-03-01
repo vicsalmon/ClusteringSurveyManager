@@ -1,6 +1,7 @@
 #Survey & User Clustering System
 
 ##About The Project
+
 A comprehensive Java-based application designed to manage surveys and analyze user responses. Beyond basic CRUD operations for survey management, this system implements advanced **Data Clustering Algorithms** from scratch to group users based on their behavioral patterns and answer similarities.
 
 
